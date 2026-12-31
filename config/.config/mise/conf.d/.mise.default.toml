@@ -8,7 +8,7 @@ node = "lts"
 # idiomatic_version_file_enable_tools = ['node']
 
 # configure `mise install` to always keep the downloaded archive
-always_keep_download = false        # deleted after install by default
+# always_keep_download = false      # deleted after install by default (deprecated)
 always_keep_install = false         # deleted on failure by default
 
 # configure messages displayed when entering directories with config files
